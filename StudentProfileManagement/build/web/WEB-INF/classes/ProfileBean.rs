@@ -1,0 +1,1 @@
+com.studentprofile.model.ProfileBean
